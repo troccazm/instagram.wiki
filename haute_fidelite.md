@@ -1,4 +1,4 @@
-# Prototype basse fidélité
+# Prototype haute fidélité
 
 Une barre de navigation permet de naviguer facilement entre les pages d'accueil, de recherche et de profil. Elle se situe au bas de chacune de ces pages.
 
